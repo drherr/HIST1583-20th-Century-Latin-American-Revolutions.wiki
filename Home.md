@@ -34,4 +34,11 @@ errors
 ## Rubric for Discussion Questions (4 points total)  
   
 1 point for each question asked  
-1 point for each question answered as long as you respond to two different students 
+1 point for each question answered as long as you respond to two different students  
+  
+***
+  
+## Resources for Writing on GitHub  
+- [GitHub Guides: Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
+- [GitHub Help: Basic Writing and Formatting Syntax](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
+- @rxaviers [Complete List of GitHub Emoji Markdown](https://gist.github.com/rxaviers/7360908)
