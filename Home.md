@@ -39,6 +39,6 @@ errors
 ***
   
 ## Resources for Writing on GitHub  
-- [GitHub Guides: Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
 - [GitHub Help: Basic Writing and Formatting Syntax](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
+- [GitHub Guides: Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
 - [List of GitHub Emoji Markdown](https://gist.github.com/rxaviers/7360908)
