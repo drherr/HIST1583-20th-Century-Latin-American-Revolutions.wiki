@@ -30,6 +30,10 @@ grammar or spelling errors
 errors  
   
 **0 Points**: failed to turn in assignment 
+  
+-1 for less than 10 sentences or more than 12  
+-1/2 for entry out of sequence 
+
 
 ## Rubric for Discussion Questions (4 points total)  
   
