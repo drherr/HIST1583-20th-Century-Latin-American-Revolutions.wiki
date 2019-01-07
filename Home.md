@@ -15,7 +15,7 @@ material prior to clicking edit to ensure prompt edits and saves.
    
 Since we are working in a collaborative digital space please be careful not to delete or edit other
 student's entries. Just as in the classroom, it is important that we maintain mutual consideration and
-respect for each other. Note: GitHub provides detailed edit logs that will allow us to revert to
+respect for each other. Note: GitHub provides detailed edit logs (see example: [this page's history](https://github.com/drherr/HIST0501-MODERNLATINAMERICA/wiki/Home/_history)) that will allow us to revert to
 earlier editions of a page in the case of accidental deletions; please contact me via email ASAP if
 this occurs.
   
