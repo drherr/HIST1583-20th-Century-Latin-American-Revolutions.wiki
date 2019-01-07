@@ -37,7 +37,7 @@ errors
 -1/2 for entry out of sequence 
 
 
-## Rubric for Discussion Questions (4 points total)  
+## Rubric for [Discussion Questions](https://github.com/drherr/HIST0501-MODERNLATINAMERICA/issues) (4 points total)  
   
 1 point for each question asked  
 1 point for each question answered as long as you respond to two different students  
