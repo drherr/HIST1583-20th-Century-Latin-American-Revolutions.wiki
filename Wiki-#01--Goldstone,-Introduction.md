@@ -6,6 +6,3 @@
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences. 
 
 ***
- kfjas;lfjsal;dkfjals;dkfjsladkfjaslkdfjsldkfjsdlkfsdklj  
-  
-as;ldfjsldfjlsadfjlsdfjsldkjfsdljkfs
