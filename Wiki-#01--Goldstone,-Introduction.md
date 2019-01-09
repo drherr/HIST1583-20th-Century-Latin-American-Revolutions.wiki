@@ -14,6 +14,11 @@ While it may be true that multiple revolutions can contain many of the same attr
   
    
 ***  
+**Samantha Koury - @samanthakoury**  
+"After enjoying a brief euphoria over the fall of the old regime, the revolutionary opposition becomes rapidly disunited." (p. 3)  
+I chose this sentence because, even though it is quite simple and self-explanatory, there is a lot surrounding this idea. The thought of a large sum of people coming together to go against the very people that rule over them, only to disunite with one another afterwards is crazy to consider. This could show thoough how disunited they were to begin with. When we look at revolutions we often assume that the revolutionaries have almost everything in common with the change that they want to happen. However, there could be so many different reasons, or maybe just one, as to why someone would want to join the revolution. So how "united" could the revolutionaries really  be? This would explain perhaps the most important part of the revolution, the change afterwards. When you go into a revolution you should know what you want afterwards. People do  not like the government now, so after the revolution they should have a clear idea of what it should be and form that as a whole to be successful. So in my opinion, this is an important quote from the reading because the end result is the whole reason for the revolution itself.  
+***  
+ 
 **Jeremy McLaughlin - @jpmcl23**
   
 “The loyalty of the army is also crucial (p.7)”  
