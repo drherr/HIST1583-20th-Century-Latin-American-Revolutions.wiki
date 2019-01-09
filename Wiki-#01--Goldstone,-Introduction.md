@@ -6,7 +6,7 @@
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences. 
 
 ***
-Eric Ahrens
+Eric Ahrens-@era46
 
 “In the nineteenth century Karl Marx and Frederick Engels first formulated many of the key issues in the study of the revolution.” (Pg 1)
 
