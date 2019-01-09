@@ -15,7 +15,7 @@ While it may be true that multiple revolutions can contain many of the same attr
   
   
 ***  
-**Jeremy McLaughlin - @jpmcl23 **  
+**Jeremy McLaughlin - @jpmcl23**
   
 “The loyalty of the army is also crucial (p.7)”  
  I chose this sentence because it engaged me to think about how people in the country’s army are affected by a revolution.  I began to wonder how their loyalty to the nation is affected by the cause of the revolution and whether not they would chose to “defect” and fight against their government. Since they are recruited to protect the people of the government, they may have a hard time fighting against the people that they think are correct in rebelling against the government. On one hand one could argue that there is no reason whatsoever that an army soldier should not “defect” to fight for the rebellion because their loyalty is to no one except the nation and/or government. On the other hand, if many soldiers divorce their loyalty and begin to fight for the rebellion then that would make the army of the government more vulnerable to being defeated. I also started to wonder how the nation’s elite are able to keep a stronghold on keeping their military intact. The more rapidly the military degrades, the quicker the revolution can become successful. The bureaucracy can no longer compete with the rebellion, thus, allowing for a quick and easy downturn for the government. Especially if the bureaucracy has lost the support of the social elite. In my opinion, this is the biggest issue governments may face during a revolution. If the bureaucracy cannot control the loyalty of it’s military then it will surely lead to its own defeat. Suppressing the revolution should be secondary to keeping the loyalty between government and military. 
