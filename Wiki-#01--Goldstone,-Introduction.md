@@ -24,7 +24,14 @@ While it may be true that multiple revolutions can contain many of the same attr
 "After enjoying a brief euphoria over the fall of the old regime, the revolutionary opposition becomes rapidly disunited." (p. 3)  
 I chose this sentence because, even though it is quite simple and self-explanatory, there is a lot surrounding this idea. The thought of a large sum of people coming together to go against the very people that rule over them, only to disunite with one another afterwards is crazy to consider. This could show thoough how disunited they were to begin with. When we look at revolutions we often assume that the revolutionaries have almost everything in common with the change that they want to happen. However, there could be so many different reasons, or maybe just one, as to why someone would want to join the revolution. So how "united" could the revolutionaries really  be? This would explain perhaps the most important part of the revolution, the change afterwards. When you go into a revolution you should know what you want afterwards. People do  not like the government now, so after the revolution they should have a clear idea of what it should be and form that as a whole to be successful. So in my opinion, this is an important quote from the reading because the end result is the whole reason for the revolution itself.  
 ***  
- 
+  
+***
+**Tyler D’Ascenzo - @tylerdascenzo**  
+   
+“These authors argued that people generally accept high levels of oppression and misery if they expect such dismcomforts to be their natural lot in life.” (p.5)  
+  
+This quote is really powerful when I put things into perspective. To some people, their lives are miserable because of the leaders that rule them.  People controlled by a higher power do not know any other way of life. So they learn to live with and accept the way their lives are. They are vulnerable to the effects of the political climate and have no influence at all with their voice or actions. It is almost as if they fall into a poor habit of just accepting the negative lifestyle instead of revolting. Essentially, people merely give up in the face of adversity because they feel that change is impossible. Today in the US, people that feel as though they are being oppressed rally together and challenge their opposition. They do not allow it to be a part of their way of life and accept it.  It is sad to think that some people could give up and accept their situation because it becomes a part of their normal life. 
+***
 **Jeremy McLaughlin - @jpmcl23**
   
 “The loyalty of the army is also crucial (p.7)”  
