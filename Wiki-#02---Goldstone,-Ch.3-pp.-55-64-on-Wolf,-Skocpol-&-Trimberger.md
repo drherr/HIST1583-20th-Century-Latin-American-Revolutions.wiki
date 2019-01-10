@@ -1,4 +1,4 @@
-# Due Date: Monday, January 14th by 10am  
+# Due Date: Wednesday, January 16th by 10am  
   
 **Example Entry**  
 (Dr. Herr- @drherr)  
