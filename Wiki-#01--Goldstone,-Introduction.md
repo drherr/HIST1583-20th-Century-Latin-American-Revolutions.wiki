@@ -6,12 +6,6 @@
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences. 
 
 ***
-Eric Ahrens-@era46
-
-“In the nineteenth century Karl Marx and Frederick Engels first formulated many of the key issues in the study of the revolution.” (Pg 1)
-
-This quote is important to me because it states how Karl Marx and Frederick Engels started to studied issues that caused revolutions in different countries of the world. These were very influential men that lived during the 19TH century Europe that had radical views on how society in Europe can be better.  In 1848, Marx published the “Manifesto of the Communists Party”, which till this day has been the most influential book ever written on revolutions. The Communists Manifesto had inspired the Russian Revolution.  Marx had seen these revolutions as necessary phases to go to feudalism to capitalism than to communism itself. He believed that there had to be a feudal revolution first, and then a capitalism revolution which he believed was the French Revolution. Even though Marx lived before the Russian Revolution, it is amazing how he predicted that there would be an eventual Communist Revolution. Karl Marx believed that a communist’s society would be a stable utopia for the world and there would be no more revolutions after the communist revolution. He also believed that the social class would exist anymore as there would be one class in the communist society. Without these revolutions, I believe that the Revolutions of Latin America in the 20TH century might have never happened. 
-
 **Megan Schmucker - @rushin-spy**  
   
 "Several of their observations on the "natural history" of revolutions have been valid so often they appear to be lawlike empirical generalizations:" (Page 2)   
