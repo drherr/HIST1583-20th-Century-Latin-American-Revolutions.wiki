@@ -51,6 +51,12 @@ Andrew Barnhart - @arb205
 "Popular uprisings range from traditional food riots to modern industrial strikes. For convenience, we may divide them into two kinds of uprisings that have been critical in actual revolutions; peasant revolts, and urban workers' uprising."  
 Pg.9.  
 I found this introduction and this section very important to the entire reading. When we look into the background of revolutions and how most of them occur. Along with how revolutions occur it also mentions who participates in them as well. In this section it splits revolutions into two different types. These two types are Peasant revolts and urban uprisings. In peasant revolts it mostly occurs when there is famine and their rulers or leader is too strict with taxes. Within the urban uprisings, it doesn't matter about the personal relations with peasants, it relies more on the large population of people in an urban setting. 
+
+Eric Ahrens - @era46
+“Poplar uprisings range from traditional food riots to modern industrial strikes.” (Page 9)
+This sentence is important to me because it states the different kind of uprisings that happen within a revolution itself. The text divides these kinds of revolts into peasant revolts and the other is Urban Uprisings. Peasants don’t have control over the land and property that they work on because usually a land lord owns the land itself. The peasant is basically a slave to the landlord even though the landlord does have to pay the slave. Peasant revolts usually happen when the greedy landlord gets too much money and the peasants are starving themselves. This usually leads to revolt and rebellion. On the other hand urban uprisings, the relationship between peasants, landlords and the state is less important for the actual uprising. These revolts usually happen in the streets and cities within a country. Urban rioters are usually people that laborers and artisans whom vary in social classes as opposed to being in the lowest class. These two types of rebellions are the core roots to what usually leads to a revolution.
+
+
 ***
 **Connor Heath - @cjh115**  
 "A key element element in revolutionary conjunctures in the modern world is the willingness of international superpowers to support or resist revolutionary movements." (p. 12)   
