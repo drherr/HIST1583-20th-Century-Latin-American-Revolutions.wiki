@@ -3,12 +3,22 @@
 **Example Entry**  
 (Dr. Herr- @drherr)  
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
-I chose this sentence because........and my reason and explanation should go on for ten-ish sentences. 
+I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.   
+  
+***  
 
-***
 (Kylie Decesere- @Kylie-D) "Each kind of peasantry forms a potential enclave of rebellion in times of mounting pressures on peasants' traditional ways of life." (p.56) I chose this sentence because it stuck out to me that peasants were treating completely different than someone would have been if they were of a higher class. Peasants lived a completely different life than everyone else and it really showed that no one cared. Peasants had to work much harder for everything and still did not have nearly as much as other people did. It also stuck out to me because peasants' lives were way different than everyone elses. By this I mean that they were farmers and worked alone on their own land. The reading then states some more facts about peasants and their daily lives. Their lives practically revolved around the way the year would go all because they would have to farm. So, peasants had to work harder than everyone else while still getting less in return. This quote also stated that there are different kinds of peasantry. All in all, I don't think that all peasants weren't content, so they would then want to rebel. However, I do think that there may have been a few who probably just gave up and dealt with it.   
   
 ***  
+
+**(Sam Leonard - @Ace-Trainer)**  
+
+“Romantics to the contrary, it is not easy for a peasantry to engage in sustained rebellion.” (56)  
+
+I chose this sentence because I found the word choice to be interesting.  The way that the author begins the sentence with “Romantics.” This caught my eye as at first glance it almost seems out of place. Putting more thought into it, however, I find that it is quite appropriate and that I enjoy its usage here. It is good way to refer to those who may be optimistic in their way of describing what they may believe a rebellion like this to be like. Or perhaps, those who like the story of an underdog. While they acknowledge that there are hardships, people like it when those they are rooting for come out on top. Applying this to the context of peasantry rebellion, it the perfect situation for this type of story. Another point is that one might think at first that with peasants comprising a large portion of the population that this would make a rebellion easy to sustain. This is not the case as having a lot of rebels does not automatically solve everything as more goes into a rebellion than participation.  
+  
+***
+  
 **Megan Schmucker - @rushin-spy**  
   
 "Peasants cannot rebel successfully in a situation of complete impotence; the powerless are easy victims." (pg. 58)  
