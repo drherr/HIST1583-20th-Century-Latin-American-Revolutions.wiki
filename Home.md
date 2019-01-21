@@ -43,7 +43,19 @@ errors
 1 point for each question answered as long as you respond to two different students  
   
 ***
+ 
+## Rubric for Wiki #3-#10 will change to 10 points and questions/answers will become optional for no points
+ 
+**8-10 Points**: well-explained and well-written answers to all requirements for the assignment; none or minor
+grammar or spelling errors 
   
+**5-7 Points**: some requirements met and some incomplete answers and/or grammar and spelling errors  
+  
+**1-4 Points**: most requirements not met, poorly written and incomplete answers/ many grammar and spelling
+errors  
+  
+**0 Points**: failed to turn in assignment . 
+ 
 ## Resources for Writing on GitHub  
 - [GitHub Help: Basic Writing and Formatting Syntax](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
 - [GitHub Guides: Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
