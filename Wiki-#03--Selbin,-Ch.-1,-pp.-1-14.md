@@ -11,7 +11,9 @@ I chose this sentence because........and my reason and explanation should go on 
 “Revolution remains endlessly fascinating to scholars and activists alike; it is, H.L. Mencken once suggested, the ‘sex of politics.’” (1)  
 
 This quote in the introduction is an interesting analogy in the way that it describes revolutions. I find it interesting that the author chose to use this as it is in a way quite crude. That said, however, I find that it is perhaps appropriate in its usage from what it initially conveys, and how Selbin continues to discuss revolutions. This analogy first conveys the sense that revolutions are an interesting subject that one could discuss without getting tired of it. Selbin continues after this analogy to state that the term has lost some momentum. Selbin explains that this is because the term revolution is used more commonly now in ways to exaggerate or put emphasis on things. This has caused the term to lose its punch. This is where the analogy comes in, as the same could be said on the topic of “sex.” This word, while at one time may have been a bit taboo, is not anymore (or at least not to the degree that it may have once been). This is partially because the atmosphere around this topic has changed, and it is more easily discussed, but also because of the evolution of language, and the term now has a different connotation (seems more formal). There are different euphemisms used and it is used in ways to describe how good something is, like food. This is why I chose this quote, as I found its usage interesting, and perhaps just a bit accurate.  
-***
+***  
+  
+
 
 **Samantha Koury** - @samanthakoury  
 "... confusion arising from the lack of 'adequate distinctions may slow solving problems of explanation. Hence, though we need no define, we must often distinguish.' Rather than offer yet another 'precise' definition of revolution, what I propose here is a working definition that builds directly on preexisting conceptualizations." (p.4-5)  
