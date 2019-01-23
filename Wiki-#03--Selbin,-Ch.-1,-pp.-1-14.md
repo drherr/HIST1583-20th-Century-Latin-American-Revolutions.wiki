@@ -34,7 +34,8 @@ In each reading that we have, there is a continuous discussion on finding a defi
   
 ***  
 **Jeremy McLaughlin - @jpmcl23**  
-  “Revolutions, for Marx, were not events but processes: class-based movements driven by the inherent contradictions - objective contradictions - in society.” (Pg 6) 
+  “Revolutions, for Marx, were not events but processes: class-based movements driven by the inherent contradictions - objective contradictions - in society.” (Pg 6)  
+  
   Karl Marx believed that a revolution did not just occur over the course of a few event, but had a sophisticated advancement of ideas, events, and movements. He often argued that conflict was unavoidable and thus any change to social structure could possibly lead to war and/or uprising. The proletariat was key. If they could cause a stir to the wealthy, the bourgeoisie, then they could make any other social and political change in a given country or government. Since Mark believed that revolutions were a class driven phenomena, then the movement would begin in the lower class and work its way up. However I tend to think it is the other way around. The wealthy or upper class individuals have more grounds to stand on when it comes to an uprising or revolution, thus they have the means necessary to persuade the lower and middle class as to the basis of the movement. Class often times is determined by economics, if you have money than you are more likely to be inclined as to what is going on in a given government, and what steps are being taken to ensure that your wealth is protected. In a socialistic society, the rich get richer and poor get poorer. No other way to get around it, if the lower classes have no means to protect themselves after the revolution, then they will just become subject to the cruel aftermath.  
   
 ***
