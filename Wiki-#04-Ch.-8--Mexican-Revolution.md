@@ -55,3 +55,14 @@ I chose this sentence because I found this to be interesting. I was not aware of
 "It did not take them long to realize that they enjoyed a dormant but fortuitous asset - the cooperation of much of rural Mexico." (p. 433-434)
 
 I chose this quote because I found it interesting that the early Mexican Revolution has similarities with the theory on eastern vs western revolution. Mexico shares similarities with eastern revolutions, as it began with the rebel forces gaining power in the countryside and living off the land. The text mentions these forces were not armies or peasant mobs, but rather a collection of both as well as people from nearly all walks of life. Specifically, it states that it could include those who agreed with either school of thought as well as those who heard of neither. The only thing these rebels held in common was that they viewed Diaz as the cause of everything wrong in Mexico. For many, this was enough to take up arms against the government and begin attacking even the smallest outposts. None of this would be possible without the support of those living in the countryside, however, as they relied on this population for food and shelter. Had the rural population sided with Diaz, this wouldn't have been the case.
+
+***
+**Chris Dutrow - @chrisdutrow**  
+  
+“The cientificos continued to be loyal apologists for the dictatorship, but a younger generation of intellectual activists, embracing a new faith and unwilling to be intimidated by the arrogance of the cientificos, began to question the effete dictatorship.” (pg. 421)  
+  
+I chose this sentence because it gives the reader insight into some of the emerging liberal ideals seen in the 20th century. Generations were starting to question the governments they lived under. This evolution of liberalism was revolutionary in its own ways. It also sets the tone for the coming conflict that will attempt to reshape Mexico. Despite Porfirio Diaz’s attempts to improve the Mexican economy, he failed at keeping popular support. When studying revolutionary theory, we learned the importance of economic conditions. In this instance the Mexican economy was doing well for some, namely the business and upper class. But for most of the lower working class, making a living was hopeless. These younger more politically aware liberals would be initially unsuccessful. But in time this new generation would try to change things for the hope of a brighter future. This quote outlines this and also helps set the revolutionary undertone of the 20th century.  
+  
+***
+  
+
