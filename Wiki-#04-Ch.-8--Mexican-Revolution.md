@@ -3,9 +3,18 @@
 **Example Entry**  
 (Dr. Herr- @drherr)  
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
-I chose this sentence because........and my reason and explanation should go on for ten-ish sentences. 
+I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.  
+  
+***  
+  
+**Jeremy McLaughlin @jpmcl23**  
 
-***
+"A system that perpetuated itself for the sake of order and economic progress, and atrophied in the process, became less and less palatable to an increasing number of young, socially aware Mexicans" (p.421)  
+  
+  I chose this quote because it related to some of the theories we discussed in the first few weeks of class. More specifically, the rise of capitalism leading to an overthrow of the government, causing a rebellion. The rise of capitalism in Mexico was a disastrous affair. There was a unprecedented amount of government fraud and cover ups. Elections were "real" but were predetermined to make it look as if it was a true election, thus resulting in the election or reelection of unwanted politicians. This is a problem because it usually results in a dictatorship for the country pulling this scheme off. Mexico enjoyed economic stability, however, only those with power gained wealth from the economic boom. This style of government doesnt last long without any kind of resistance. After a few years under Diaz, young Mexican activists began to question the legitimacy of the Mexican Government, leading to activists like Wistano Luis Orozco, bringing up social issues rather than political. I'm definitely interested to see how the Mexican Revolution plays out regarding some of the theories we have discussed in class. 
+***  
+   
+
 Abigail Noll - @alsoarushin-spy
   
 “Not yet ready to preach the injustice of private land ownership, through its columns they supported the nascent liberal movement in San Luis Potosi and decried the excess of Porfismo.” (p. 422)
