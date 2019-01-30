@@ -6,6 +6,14 @@
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences. 
 
 ***
+Abigail Noll - @alsoarushin-spy
+  
+“Not yet ready to preach the injustice of private land ownership, through its columns they supported the nascent liberal movement in San Luis Potosi and decried the excess of Porfismo.” (p. 422)
+  
+I picked this because of a minor nitpick, but one that bothered me, nonetheless.  Abolishing private property is not a liberal ideal, it is a Marxist one.  It is one of the most important distinctions between the two ideologies, which while similar in goals tend to find themselves diametrically and often violently opposed to one another.  This suggests to me that the book is an American work, as our idea of “liberal” while still not Marxist, is much further left than the actual political philosophy of Liberalism.  Now that my petty complaint is out of the way, this sentence is about the Flores Magon brothers and their revolutionary newspaper.  What they published got them arrested multiple times, as Diaz’s regime was incredibly restrictive of freedom of the press.  Each time they get arrested their writing becomes more radical, which appears to have alienated them from more mainstream thought.  Freedom of the press is usually considered to be part of any healthy government, but I do not recall any of the theories of revolution we went over really mentioning it.  This is a shame, as the progression of the brothers from actual liberals to Marxists as their voices were suppressed has me questioning if similar trends of suppression causing a turn to radicalism can be traced in the journalists of other revolutions.  The people as a whole in Mexico initially rebelled with very liberal principals.  Their resort to violence and revolution was their “radical” idea of how to gain freedom.  They did not take things further until they felt they had no other option.
+
+***
+
 Charles Mensah - @charlesmensa
 
 "In the thousands of copies of Regeneracion, smuggled into Mexico monthly, the Flores Magon brothers and their liberal compatriots in exile exposed the regime as intellectually impoverished and socially bankrupt” (424)
