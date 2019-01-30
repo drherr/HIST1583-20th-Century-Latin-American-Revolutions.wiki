@@ -12,8 +12,11 @@ I chose this sentence because........and my reason and explanation should go on 
 "A system that perpetuated itself for the sake of order and economic progress, and atrophied in the process, became less and less palatable to an increasing number of young, socially aware Mexicans" (p.421)  
   
   I chose this quote because it related to some of the theories we discussed in the first few weeks of class. More specifically, the rise of capitalism leading to an overthrow of the government, causing a rebellion. The rise of capitalism in Mexico was a disastrous affair. There was a unprecedented amount of government fraud and cover ups. Elections were "real" but were predetermined to make it look as if it was a true election, thus resulting in the election or reelection of unwanted politicians. This is a problem because it usually results in a dictatorship for the country pulling this scheme off. Mexico enjoyed economic stability, however, only those with power gained wealth from the economic boom. This style of government doesnt last long without any kind of resistance. After a few years under Diaz, young Mexican activists began to question the legitimacy of the Mexican Government, leading to activists like Wistano Luis Orozco, bringing up social issues rather than political. I'm definitely interested to see how the Mexican Revolution plays out regarding some of the theories we have discussed in class. 
-***  
-   
+***  Andrew Barnhart - @arb205
+"Unlike the majority of liberal malcontents, he was concerned with social, not political, issues." Pg. 421   
+This quote is mentioned in here because it talks about Wistano Luis Orozco. He was one of the first to speak out for reform against Diaz and hi policies. He wrote several books about his displeasure about these and made the first steps to lead to change in the country. Along with the the fact that Diaz was profiting off of these enactments, which Orozco thought was wrong. He was not the only one who thought this way and possibly lit the first spark in starting a reformation. The reason that i chose this quote in general is that it mentions the first notable person to come out against Diaz, and even get a book published against him. I thought that if one notable "leader" had criticized Diaz, then many more will then soon follow in his footsteps.
+*** 
+  
 
 Abigail Noll - @alsoarushin-spy
   
