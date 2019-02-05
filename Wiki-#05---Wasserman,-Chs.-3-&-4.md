@@ -19,6 +19,15 @@ Eric Ahrens - @era46
 “When I remember the Revolution I find very deep within me a sacred sentiment, a sort of veneration, for the Mexican woman.” (Page 82)
 
 I chose this quote because it stood out to me that in the early 20Th Century in Mexico, Nicolas Duran and other Mexican men would have this amount of respect for their female counterparts. This kind of respect for women in general was very rare around the world in the early 1900’s that is what makes Mexico so special to me.  Back in the early 1900’s women in the United States weren’t allowed to participate in the military. They didn’t have the respect for the most part from their male counterparts in the United States, but it seems the exact opposite in Mexico during the course of its revolution. He goes into some poetry about the Mexican woman and goes something like this. He praises her loyalty for the cause of Mexico as well as gives her credit for being the soul of the Mexican Revolution itself. These women were brave enough not just to serve their male counterparts but actually fight alongside from them during the course of the actual fighting. He gives the Mexican women credit for never leaving her man, even if it meant death. I agree with these historians after reading these primary sources that if it weren’t for Mexican women in the revolution, the revolution itself wouldn’t have taken place. It is important to know and understand that without women history would have never taken place.
-
+  
+***  
+  
+**Megan Schmucker - @rushin-spy**  
+  
+"She was an angel for the soldier; lighting his spirit so that he could reach victory because that meant the realization of the ideals of the Revolution and dignity for his sons and future generations." (pg. 83)   
+  
+Over the course of chapter three, much was said about the roles that the soldaderas played in the revolution. I was expecting some of the focus to be on them fighting on the battlefield beside the men, however that is not what happened. Much of the primary source documents focused instead on how the women supported the men by following them to prepare food for them and to provide moral support. While both of these things are important to keep the fighting going, the documents used seem to forget that some women also fought, not just play mobile housewife. This may be due to the fact that the documents come from that time, thus carrying the gender bias of the early twentieth century, limiting our knowledge of the role women truly played. Another reason that the information on women in the war may be because they were not able to write down their experiences, thus keeping their experiences in the dark. In one of our previous readings, it said that the war would not have been made possible without women and their efforts. While I am not trying to undermine this and make their role seem less important than it was, the author of the book could have included more about the role women played to show what else they did. This, however, may not have been possible as the sources to show women as fighters may not exist. Either way, women played many important roles in the revolution, whether they fought themselves or kept the men going through food and support and their work in the fighting should not be diminished.   
+  
+***
   
   
