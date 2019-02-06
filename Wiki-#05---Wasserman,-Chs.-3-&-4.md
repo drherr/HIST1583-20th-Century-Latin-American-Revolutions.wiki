@@ -49,6 +49,7 @@ Over the course of chapter three, much was said about the roles that the soldade
   
 ***
 **Alexander Jai Khattri -@ajk127**
+
 “If Adelita ever left with another
 I would follow her by land and by sea
 If by sea, in a powerful warship
