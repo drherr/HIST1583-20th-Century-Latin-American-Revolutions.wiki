@@ -6,9 +6,13 @@
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences. 
 
 ***  
+**Abigail Noll - @alsoarushin-spy**
   
+  “The old woman broke in: ‘Yes, and all that is true. When we go so far and suffer so much for our men, we are cruelly treated by the stupid animals of Generals.’” (p. 53)
   
-  
+I was in Dr. Kimball’s American Rev class last semester, and as we went over the role of women in that class, I was looking for similarities here.  I selected this one from the very first document because it colored my expectations when reviewing the others.  The experiences of the soldaderas as described in documents 15 and 16 makes it sound similar to the camp wives of European warfare, but these women seemed to have a more active role in the fighting.  The complaint about the generals is seemingly corroborated in document 17 in the account of Maria, who mentions she was taken from her house by an officer despite the pleading of her mother.  Focusing on the important role these women played in the revolution and that it would not have happened without them is important, but sugar coating their experiences in favor of painting them as feminist heroes will not help their misplacement from the historical narrative.  These women were not empowered by their ability to hold a gun and shoot the enemies of the revolution.  I would argue they were further oppressed by it.  The older woman here was dragged along to war because her husband could not understand how he would survive without her.  The woman in the description of the selection, Elizabetta, is desperate to sleep alongside a man she does not know and not the one who claimed her just so she feels she is not being taken advantage of.  There is only glory for these women in hindsight, loved though they may have been by the lesser soldiers.  
+
+ *** 
 Lucas Kaufman- @Lkaufman09  
   
 "Yes and all that cruelty is true. When we go so far and suffer so much for our men, we are cruelly treated by stupid animals of Generals."   
