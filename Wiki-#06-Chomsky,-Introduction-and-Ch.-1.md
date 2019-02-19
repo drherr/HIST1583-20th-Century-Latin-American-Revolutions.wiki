@@ -8,7 +8,9 @@ I chose this sentence because........and my reason and explanation should go on 
 ***  
 
 Eric Ahrens - @era46
+
 ““Fidel Castro is a symbol,” one of my Cuban colleagues tried to explain in a talk at a college in Maine a few years ago.” (Page 12)
+
 Fidel Castro had a big impact on Cuba during the 20TH Century that he has become a cultural icon not in just Cuba but the rest of Latin America; this is why I chose this sentence. Most Americans today view Castro as a villain that almost nuked the United States during the Bay of Pigs invasion in the early 1960’s. This is a time when we weren’t on good terms with the Soviet Union and Fidel Castro made relations worse by allowing the Soviet Union to place nuclear bombs in Cuba. Most Cubans view him differently than their American counterparts do. For example in the year 2000, Fidel attacked the neoliberal economic policies and corporate globalization that allowed poverty to develop in Cuba. To Cubans he was a hero and not a villain. An interesting statistic due to all these polls on the public opinion on Fidel Castro is that these phone calls were made only to the people that could afford phones. This meant that those in poverty had no say on how they felt on Fidel Castro. Only the middle class and the rich could voice their opinions on the Cuban Dictator. In the United States, Americans take everything for granite, like having iphones for example but in the rest of the world only wealthy people can afford cell phones, so the government only gets the opinion of the wealthy and not the suffering poor. So when Cubans approve of Fidel Castro, to me it’s only the voice and the opinion of the wealthy Cubans.  
 
   
