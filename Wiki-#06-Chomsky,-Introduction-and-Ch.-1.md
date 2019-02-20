@@ -88,3 +88,13 @@ This sentence is an excerpt of a much longer quote by Samuel Flagg Bemis. It is 
 "In Cuba, colonial rule lasted over a century longer, and slavery was understood as a art of the colonial system, firmly rejected by many leaders of the independence movement." (p. 18)
 
 I chose this quote because I found this difference between Cuba and the US very interesting. When the US declared its independence, there were those that wished to abolish slavery with the Constitution. Ultimately this never happened, and slavery continued for nearly another century and the country was heavily racially segregated. In Cuba, however, the opposite occurred. Jose Marti said that being Cuban comes before race, and that Cuba would be a country for everyone. To me, this fits more with "All men are created equal" than the United States after its independence. I believe this is a distinction of colonial and private agriculture. As much of the farmland in British North America was privately owned, slaves could be seen as "private" property rather than property of the colonial government. From what I interpreted from the text, the opposite was the case in the Spanish colonies, where most colonists and slaves worked on farms owned by the Spanish government. In the United States, slaves continued to be viewed just as property owned by private citizens after independence, while in Cuba slaves were seen as fellow people who could fight for independence.
+
+***
+**Alexander Jai Khattri -@ajk127**
+“One could say that there were at least two Cubas in the 1950s.” (p. 28)
+
+I for one cannot pretend to know much about the Cuban revolution. I was never taught it in school, but was always interested in the political climate and the necessity of revolution in Cuba. 
+From my understanding, under the regime of Batista, the Cuban economy was skewed in two opposing directions. One half of the population was exceedingly wealthy, or at the least above middle class. The other was so poor they struggled to have balanced diets and decent meals. Batista as I understand was a populist leader, who adopted many of the popular aspects of organizing government from the people of Cuba. Whether or not he actually upheld this prospect or favorable chose which aspects is unknown to me. Seeing as this is a class on revolutions, I shouldn’t be surprised as to how this regime fails, but nonetheless I’m interested in learning how, and how Fidel Castro was able to take the reigns of government for the better or for the worst. 
+
+***
+
