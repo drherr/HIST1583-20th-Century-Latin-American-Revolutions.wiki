@@ -23,7 +23,8 @@ I chose this quote because I believe it will provide great insight into what’s
 
 
 **Matt Nowakowski - @mattnowakowski**
-  "Socialist logic is based on the idea that human needs, rather than profit, should govern what and how much is produced." (Page 9)
+ 
+ "Socialist logic is based on the idea that human needs, rather than profit, should govern what and how much is produced." (Page 9)
 
 I agree and disagree with Chomsky's comparison of capitalism and socialism.  Overall I think it is a fair assessment of the two but this quote stood out to me because although it is correct in the sense that capitalism is about profit, socialism doesn't always address basic human needs.  Her main issue is that when there are hungry people, she says that capitalists do not care unless they have the money to pay for the food.  Where in a socialist society, the hungry people will be fed even if they do not have the money for the food because food is a basic human need.  I disagree with that because there have been plenty of examples of people being hungry because there isn't enough food in a socialist society because of  government rations.  Which have also occurred in capitalist societies in extreme cases like the Great Depression in the United States.  She also tells how capitalism is not useful to be implemented in third world countries and I partially agree with that.  I think in extreme measures capitalism can not thrive and therefor a more socialist like society should be created temporarily to get the country on the right path.  Government should be there to help the people but not dictate every aspect of everyday life which can happen when socialist leaders get too power hungry.  Once leaders become too comfortable controlling their citizens, then there is basically no chance of the conversion over to capitalism even though there is the potential to help the country overall and thrive. 
 
