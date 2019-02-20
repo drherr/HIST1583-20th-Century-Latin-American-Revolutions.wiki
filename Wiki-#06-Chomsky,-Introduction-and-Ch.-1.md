@@ -18,7 +18,15 @@ Chris Dutrow - @chrisdutrow
 “Latin Americanists have frequently found themselves at odds with U.S. policy makers regarding the region.” (pg. 4)  
   
 I chose this quote because I believe it will provide great insight into what’s to come for our Cuban study. Knowing about constant US intervention in the Americas is an important detail that shouldn’t be overlooked. Historically the US has used its influence to better its own interests in the region, whether through dictatorships, or direct intervention. This quote outlines Latin Americanists disapproval of US intervention. These conflicting viewpoints will bring these two sides to butt heads. This quote also paves the way for the following paragraphs discussion on Latin American studies itself. Since we are all taking a Latin American studies class, this paragraph is important. Decades ago, the US tried to use scholarshiped Latin Americanists to its advantage. These students were expected to give back to the US government since they were properly educated. The US had absolutely no boundaries when it came to finding ways to hold their assets in Latin America. Its predatory of the United States to constantly meddle in another country’s affairs, especially when your only excuse is “interests”.  
-  
+
+***
+
+
+**Matt Nowakowski - @mattnowakowski**
+  "Socialist logic is based on the idea that human needs, rather than profit, should govern what and how much is produced." (Page 9)
+
+I agree and disagree with Chomsky's comparison of capitalism and socialism.  Overall I think it is a fair assessment of the two but this quote stood out to me because although it is correct in the sense that capitalism is about profit, socialism doesn't always address basic human needs.  Her main issue is that when there are hungry people, she says that capitalists do not care unless they have the money to pay for the food.  Where in a socialist society, the hungry people will be fed even if they do not have the money for the food because food is a basic human need.  I disagree with that because there have been plenty of examples of people being hungry because there isn't enough food in a socialist society because of  government rations.  Which have also occurred in capitalist societies in extreme cases like the Great Depression in the United States.  She also tells how capitalism is not useful to be implemented in third world countries and I partially agree with that.  I think in extreme measures capitalism can not thrive and therefor a more socialist like society should be created temporarily to get the country on the right path.  Government should be there to help the people but not dictate every aspect of everyday life which can happen when socialist leaders get too power hungry.  Once leaders become too comfortable controlling their citizens, then there is basically no chance of the conversion over to capitalism even though there is the potential to help the country overall and thrive. 
+
 ***
 Eric Ahrens - @era46
 
