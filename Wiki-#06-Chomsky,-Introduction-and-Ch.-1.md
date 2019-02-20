@@ -20,7 +20,7 @@ Fidel Castro had a big impact on Cuba during the 20TH Century that he has become
   
 While there are many important and interesting quotes in the introduction and first chapter, I found this one to be the most refreshing. In many of the history books that I have read, none of them, that I can remember at least, informed the reader that the information contained within may have been affected by the bias of the author. Not only did Chomsky inform the reader that what they are reading may be biased, but that it is also biased in favor of Cuba. Much of what we read, as residents of the United States, tends to depict Cuba as a terrible communist society that wishes to see the end of capitalism and everything that the US stands for. This, however, is not the case. Everything that is taught about Cuba in most schools is a product of the Cold War and the fears held by American citizens of being invaded by the communists. The fact that this book will be, if anything, biased against the United States will be very interesting. Also, it was interesting to read what changes were made to the book since the first edition was published. Many of the changes were made to include more recent literature and research, in addition to including more current events. By making improvements such as this and informing the reader of her possible bias, Chomsky has gained my interest in what is contained in her book, and respect.  
   
-  
+***   
 **Lucas Kaufman - @Lkaufman09**   
   
 "U.S. investors, including both individual planters and well-known companies like Hershey and the United Fruit Company, began to take over the production of sugar in the late nineteenth century". (p. 17)
