@@ -10,7 +10,16 @@ I chose this sentence because........and my reason and explanation should go on 
 Samantha Koury - @samanthakoury  
 "Either free forever, or forever fighting to be free" (p. 2)  
 This quote is mentioned in the very beginning of the introduction and almost seems to be skimmed right over and into other things. The author mentions how this quote is on a billboard with a black hand and white hand chained, showing Cuba's fight for independence from Spain. I feel as if this quote helps introduce almost everything that is about to be talked about, but not mentioned afterwards. This section even mentions President Bush and President Obama, saying how they discussed Cuba and that they are the last region around to have no freedom. The way that slavery specifically was talked about in this section seemed as if Cuba still had slavery today, or at least very recently. However, I did some research to be sure and they had abolished it one year after the U.S. did. Although slavery is abolished, Cuba is a communist country with very little freedom for the people. Now this quote stood out to me because it can also be applied universally to any country at one point and/or personal situation depending on how serious you take this quote. I related it to certain things going on in the U.S. even, where there is absolutely freedom. For example there's people feeling like they are constantly fighting for their own personal freedom in expressing who they are without getting any backlash for it. So whether you look at this quote in a serious manner in regards to Cuba and their freedom, or a person wanting to freely express themselves, this quote was a great way to introduce this section and book. 
-
+  
+***  
+  
+Chris Dutrow - @chrisdutrow  
+  
+“Latin Americanists have frequently found themselves at odds with U.S. policy makers regarding the region.” (pg. 4)  
+  
+I chose this quote because I believe it will provide great insight into what’s to come for our Cuban study. Knowing about constant US intervention in the Americas is an important detail that shouldn’t be overlooked. Historically the US has used its influence to better its own interests in the region, whether through dictatorships, or direct intervention. This quote outlines Latin Americanists disapproval of US intervention. These conflicting viewpoints will bring these two sides to butt heads. This quote also paves the way for the following paragraphs discussion on Latin American studies itself. Since we are all taking a Latin American studies class, this paragraph is important. Decades ago, the US tried to use scholarshiped Latin Americanists to its advantage. These students were expected to give back to the US government since they were properly educated. The US had absolutely no boundaries when it came to finding ways to hold their assets in Latin America. Its predatory of the United States to constantly meddle in another country’s affairs, especially when your only excuse is “interests”.  
+  
+***
 Eric Ahrens - @era46
 
 ““Fidel Castro is a symbol,” one of my Cuban colleagues tried to explain in a talk at a college in Maine a few years ago.” (Page 12)
