@@ -5,7 +5,15 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences. 
 
-***
+***  
+  
+**Lucas Kaufman - @Lkaufman09**  
+  
+"U.S. policy greeted the Cuban Revolution with a single-minded focus on the interests of U.S. investments in Cuba." pg. 57  
+  
+While studying history throughout my life I feel like the words "focus on the interests of the U.S." is the most common thing I can connect between all of my history classes. That may be because we live in the U.S. but as I've been getting into college courses and out of the high school class room the interests of the United states becomes more and more negative and less of us being a savior. That in itself is why I enjoy doing these readings and studying others countries history because while studying the Mexican Revolution and now going into Cuba its becoming more apparent that the U.S. has caused problems for people looking for a better life, in the interests of investments in business. While reading this, it made me think of what is going on today at the border with the immigration issues. This may have no correlation what so ever, but to me I thought of how the United States policy makes always seem to treat people who aren't in the U.S. as a means of ends such as getting money or fixing and issue rather than seeing them as people. To the government these people are just in the way of making more money or spending less money, and I think it leads to them being portrayed as evil. For example, the way Cuba is portrayed in high school history classes as an evil communist state hell bent on fighting democracy. Today we see the immigrants being portrayed as terrorists, evil drug dealers, and criminals rather than people who are looking for a place where they can feel safe. For me Fidel Castro has always been portrayed as a ruthless dictator, and a communist in a failing nation, but the document Facing U.S. Aggression, he is referred to as "Prime Minister, which was a new thing for me I didn't see coming.  
+  
+***   
 
 Eric Ahrens - @era46
 
@@ -32,4 +40,3 @@ Charles Mensah - @charlesmensa
 But somehow it is strange to hear the State Department say, ‘You are living in the Free World, in the Free World you must stay.’” (74)
 
 I chose this quote because it really brings the chapter to an interesting end. The quote is purposefully ironic, restricting Worthy from leaving a country that is supposed to be “free” when in reality, this “free” country is restricting itself. This quote speaks dividends to how the relationship between Cuba and the United States deteriorated throughout the course of the chapter. In all honesty, when it comes to who is responsible for causing this divide, I was happy to find out how much the United States played a role in this divide. I cannot support the actions of the United States in how they handled their diplomatic relationship with Cuba because the roots of their issues with the Cuban government is purely economic. The second that the Cuban government made strides to be more independent and to rid themselves of United States influences (through Agrarian Reform), the United States responds by trying to destabilize the Cuban government altogether (from what I understand). I was under the assumption that the reason that diplomatic ties crumbled between the nations was because of the threat of communism, a reason that I supported considering the close proximity of the two nations. Especially during the Cuban Missile Crisis, I was in support of the United States because of the aggressive stance that the Soviet Union had by placing fully operational missiles in Cuba. After reading the chapter, I can understand why Castro allowed these missiles to be placed in Cuba due to threat of another invasion on Cuban soil similar to the Bay of Pigs invasion. Both sides are at fault clearly for the crisis itself, but the United States are by no means innocent considering their past transgressions against the Castro regime.
-
