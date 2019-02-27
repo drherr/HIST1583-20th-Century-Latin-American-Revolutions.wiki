@@ -6,7 +6,14 @@
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences. 
 
 ***  
+  **(Sam Leonard – Ace-Trainer)**  
   
+“According to this perspective, the United States seeks economic gain from Latin America, and often opposes real democracy and economic development there because these would reduce the U.S. ability to exploit its neighbors.” (55)  
+  
+This feels like it rings quite true, and that it is a cold-hard truth. The cold-hard truth aspect stemming from how this quote contradicts how the United States is more commonly viewed or portrayed. Some may view the United States as a country that can do no wrong. This portrayal is also different than how many mainstream history books, especially those used in school, would choose to portray the United States. This being as something akin to a big brother, but with better connotations, or essentially the hero among other nations “helping” those in need. But this is not quite the case. This is seen quite obviously in the situation with Cuba, as earlier the United States backed Batista to help him. Cuba is not the only example of this happening. The United States has put dictators in power in other countries as well, or sometimes just supported the position of one as was the case in Iran with Mohammad Reza Pahlavi in the 1950s. The United States does this for the benefit of itself all the while espousing freedom and democracy for all. It is quite hypocritical. 
+
+***   
+
 **Lucas Kaufman - @Lkaufman09**  
   
 "U.S. policy greeted the Cuban Revolution with a single-minded focus on the interests of U.S. investments in Cuba." pg. 57  
