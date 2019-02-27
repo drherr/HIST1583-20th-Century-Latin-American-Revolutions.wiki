@@ -54,7 +54,13 @@ This quote really stood out to me, as it seemed like something that would have b
 Link to original Kennedy quote: https://history.state.gov/historicaldocuments/frus1961-63v11/d201 (Quote is the second sentence of the third paragraph.)  
   
 ***
+(Chris Dutrow)- @chrisdutrow)  
+  
+“Terrorist attacks on Cuban targets both inside and outside of the United States mushroomed after the founding of CORU.” (p. 73)  
+  
+I chose this quote because it provides insight into the selfish and dark nature of US foreign policy. The September attacks of 9/11 provided us with the casus belli to begin direct operation into the middle east. Most notably Iraq and later Afghanistan. Seeing that the US’s very own CIA and FBI were involved in terrorist operations both at home and abroad is ridiculous. Just seeing a sliver of our covert operations would make most US citizens doubt the responsibility of their government. If the US cared about its own citizens, why would it actively pursue and possibly even kill these “targets” because of their politics? The CORU was backed directly and indirectly by the United States. The thing that surprised me the most (I’ll look into this more) was the fact that the FBI was also involved. The CIAs dark past is no surprise to anyone, but the FBI? This quote outlines much of the attitudes displayed by the US then in the Cold War and even now. This quote exemplifies the hypocrisy in US policy and how we support/supported terrorism, while also unilaterally condemning it.  
 
+***
 Charles Mensah - @charlesmensa
 
 But somehow it is strange to hear the State Department say, ‘You are living in the Free World, in the Free World you must stay.’” (74)
