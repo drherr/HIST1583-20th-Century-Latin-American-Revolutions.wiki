@@ -6,6 +6,13 @@
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences. 
 
 ***  
+  **(Abigail Noll - @alsoarushin-spy)**
+  
+  “Fernando Ortiz offered the term “transculturation” back in 1940 to analyze the diversity of Cuba’s peoples and how they interacted and became Cuban.  In contrast to the United States, where Anglo culture was dominant, in Cuba an entirely new, mixed culture had emerged out of the mixing of peoples from Africa, America, Europe, and Asia.” (p. 54 Kindle Edition)
+  
+Forgive me for the location of this quote, but I chose it because it makes a very interesting point about the Cuban revolution.  To the first point, what we have learned so far about the Cuban revolution echoes a theme of the Mexican revolution.  There is a sense that through the revolution the “true” cultural identity of the people of the country was made.  The people themselves view this as a restoration of what was already there, with any changes to previous status quo being viewed as natural because they themselves are making them.  Historians then when examining the process are initially inclined to write about this restoration as an invention of the revolution.  While its roots are recognized within the previous culture, the new identity is seen by the historian as unique to the new period of history created by the revolution.  This, particularly when considering the heavy-handed nature of U.S. involvement in Mexico and Cuba, is a very important thing to consider as the rejection of the previous culture led to integration and an emphasis on social cohesion of ethnic groups.  This is not something seen in earlier revolutions on the historic record.  It is not the concern of the book to compare the Cuban and American revolutions, but I would be interested in seeing such a work.  I think we could learn a lot about the social institutionalization of revolutions if we looked at why these last two Latin American revolutions resulted in a cultural emphasis on social integration.  There is also the possibility I am being fooled by a series of opportunistic writers and this desire of social equality is simply projection on their part and everything I have written here is meaningless.  That sure would be a shame, would it not?
+  ***
+
   **(Sam Leonard – Ace-Trainer)**  
   
 “According to this perspective, the United States seeks economic gain from Latin America, and often opposes real democracy and economic development there because these would reduce the U.S. ability to exploit its neighbors.” (55)  
