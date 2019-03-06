@@ -41,6 +41,17 @@ I chose this quote because I could not imagine really being able to own these th
 I found this sentence very interesting, because this was one of the reforms that was placed into the new Constitution. Prior to reading this chapter, I had believed that Raul was going to step down after ten years because of his age. This may have been the case, however, and the limits were simply placed later and happened to coincide. Whatever the case may be, the limit mentioned in the lineamientos, later became part of the newly approved Constitution. In addition to setting limits, they also called for markets reforms. This also became part of the Constitution that was voted on last week. What is most interesting about this is that the reforms I thought to be new and revolutionary for Cuba were actually in place prior to the new Constitution. This was brought up in the Cuba Study Abroad class today; the fact that many of the reforms in the Constitution were actually already in place, and that the Constitution was more of a political statement. For instance, the Cuban government was already allowing for limited ownership of private property, and they made it more official by putting it in writing. It was quite enlightening to read that other reforms were present in Cuban society prior to the new Constitution.  
   
 ***  
+**Matt Nowakowski - @mattnowakowski**
+
+"Still, a survey in Havana in 2013 showed 48 percent of the population described their economic situation as "bad" or "very bad".  
+
+I chose this quote because this number surprised me. I did not think it would be as high as 48 percent of Cubans thinking that their economic situation was bad or very bad.  Chomsky goes into detail later in chapter eight about how Cubans in the United States appreciate what the U.S. Government has done in an effort to undermine the regime and aid their fellow Cubans and their family.  The only problem is that the U.S. can only do so much without causing a disruption in everyday life in Cuba.  The U.S. Government can not completely destroy the Cuban economy, although they have tried in the past.  Destroying the economy would make life for everyday Cubans much worse than it already is and 48 percent of Cubans already think it is bad or very bad. The American Government is walking a fine line now in regards to Cuba because every U.S. president since Eisenhower has upheld the embargo and Cuban Americans want the U.S. to take a conservative approach towards the island.  The only problem with that is that it will more than likely keep the Cuban people suffering economically.  The United States seems to have dug themselves into a hole too deep in their relation with Cuba to where whatever they do now will have negative repercussions.
+
+***
+
+
+
+
 Eric Ahrens - @era46
 
 “Warming relations between the Church and the government continued under Raul Castro.” (Page 160)
