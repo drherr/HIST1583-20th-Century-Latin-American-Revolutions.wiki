@@ -5,8 +5,17 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences. 
 
-***  
-    
+***
+  
+**Jonathan Horanic - @jonhoranic**
+  
+“However, the weaknesses are also those of the command economy: overriding of people’s decision-making based on their own perceived best interests, aborted gradualist learning-by-doing, and amplification of error.’” (P. 152)
+  
+Ritter might be generalizing some of these aspects of the “Year of the Energy Revolution” in his critique. I would argue that, much like the larger discussion of Cuba, this topic is much more layered and complex. I remember coming across a video discussing Cuba’s relationship with technology on YouTube about a year and a half ago when I was searching for sources for a project. It was produced by Motherboard, a subdivision of VICE News and it dealt with a concept of “technological disobedience”. During “The Special Period”, Cubans developed Do-It-Yourself (DIY) solutions for a variety of issues, setting the stage for a wealth of shared knowledge of repair, crafting, and practical hobbyist art pieces. The video was released in 2013, so I imagine that the spirit of DIY problem solving is still alive and well in Cuba. When Ritter states that “learning-by-doing” was tossed aside, I think he is being somewhat dishonest. However, I could also see this being an issue of clarity, as Ritter may be pointing out these qualities as part of command economy as a system and not Cuba’s specifically. Either way, when presented with certain limitations, the creativity and ingenuity of people often grows in attempt to combat those limitations. Perhaps this rapid re-centralization period has had more subtle and underlining cultural impacts than the standard economic models that Ritter was referring to.
+  
+Here is a link to that video: [https://www.youtube.com/watch?v=v-XS4aueDUg](https://www.youtube.com/watch?v=v-XS4aueDUg)
+***
+      
 **(Sam Leonard -  Ace-Trainer)**  
     
 “Both those who lived the experiences, and those who learned about them in school, though, had to face contemporary realities that did not live up to revolutionary dreams.” (153)  
