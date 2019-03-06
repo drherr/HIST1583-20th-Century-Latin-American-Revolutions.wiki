@@ -15,6 +15,10 @@ Ritter might be generalizing some of these aspects of the “Year of the Energy 
   
 Here is a link to that video: [https://www.youtube.com/watch?v=v-XS4aueDUg](https://www.youtube.com/watch?v=v-XS4aueDUg)
 ***
+**(Andrew Barnhart - @arb205)**   
+"Cuba's people did not benefit equally. A survey in Havana in 2000 showed 77 percent of the population had "insufficient income to cover daily expenses;" 42 percent of Cuban's surveyed in 2007, and 43 percent in 2008, believed that low salaries and the high cost of living were the biggest problems facing their country."
+    
+I chose this quote in the section because of the illusion of equality given to children in schools but in obvious studies show that they were not equal. The irony behind all of this in Cuba is that they are said to be socialist, not necessarily communist, but they believe that all should be equal no matter race, or gender. Even though in gender there is a law set that gives women equal rights, they still do not have the same as men. Then economically, they spread the wealth to everyone, but some over the years made more money than others, and now are gradually converting into capitalism. The wage gap and the economic gap are obviously growing, which in turn will separate the poor and the rich in the country. With these growing separations between the rich and the poor, then there will be, possibly another revolution or just a governmental switch into a "American" democracy. And without a doubt, when the time comes the United States will have a say in that, and may lift the embargo, or as Trump recently did, make it even deeper.   
       
 **(Sam Leonard -  Ace-Trainer)**  
     
