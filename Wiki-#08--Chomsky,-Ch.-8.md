@@ -43,7 +43,7 @@ I found this sentence very interesting, because this was one of the reforms that
 ***  
 **Matt Nowakowski - @mattnowakowski**
 
-"Still, a survey in Havana in 2013 showed 48 percent of the population described their economic situation as "bad" or "very bad".  
+"Still, a survey in Havana in 2013 showed 48 percent of the population described their economic situation as "bad" or "very bad".  (Page 159)
 
 I chose this quote because this number surprised me. I did not think it would be as high as 48 percent of Cubans thinking that their economic situation was bad or very bad.  Chomsky goes into detail later in chapter eight about how Cubans in the United States appreciate what the U.S. Government has done in an effort to undermine the regime and aid their fellow Cubans and their family.  The only problem is that the U.S. can only do so much without causing a disruption in everyday life in Cuba.  The U.S. Government can not completely destroy the Cuban economy, although they have tried in the past.  Destroying the economy would make life for everyday Cubans much worse than it already is and 48 percent of Cubans already think it is bad or very bad. The American Government is walking a fine line now in regards to Cuba because every U.S. president since Eisenhower has upheld the embargo and Cuban Americans want the U.S. to take a conservative approach towards the island.  The only problem with that is that it will more than likely keep the Cuban people suffering economically.  The United States seems to have dug themselves into a hole too deep in their relation with Cuba to where whatever they do now will have negative repercussions.
 
