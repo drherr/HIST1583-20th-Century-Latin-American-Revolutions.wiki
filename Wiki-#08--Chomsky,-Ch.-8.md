@@ -34,9 +34,18 @@ This section struck a chord with me because I have listened to similar concerns 
 ***
 (Kylie Decesere- @Kylie-D)
 "Access to computers, video recorders, and cell phones was opened, and Cubans were granted entry to tourist hotels." (p.156)
-I chose this quote because I could not imagine really being able to own these things. These devices that are stated in the quote is something that we use in our everyday lives. We see them as something that we need. We need computers to do homework, write papers, stay in touch with the world, or to run businesses. We use phones for the same reasons, as well. Trying to understand the fact that they really weren't able to own something that I see as a necessity is hard to grasp. It's kind of like we expect everyone to own a computer and phone, so to read that was somewhat shocking. Also, the quote states that Cubans were allowed to stay in tourist hotels. At first I was kind of confused by this because here we don't have "tourist hotels" we just have hotels. It is somewhat weird to think that in Cuba they weren't allowed to stay in these hotels, they were just for tourists because it isn't something that you don't hear everyday. After reading this quote it really shows how different places can be, even in close proximity.  
+I chose this quote because I could not imagine really being able to own these things. These devices that are stated in the quote is something that we use in our everyday lives. We see them as something that we need. We need computers to do homework, write papers, stay in touch with the world, or to run businesses. We use phones for the same reasons, as well. Trying to understand the fact that they really weren't able to own something that I see as a necessity is hard to grasp. It's kind of like we expect everyone to own a computer and phone, so to read that was somewhat shocking. Also, the quote states that Cubans were allowed to stay in tourist hotels. At first I was kind of confused by this because here we don't have "tourist hotels" we just have hotels. It is somewhat weird to think that in Cuba they weren't allowed to stay in these hotels, they were just for tourists because it isn't something that you don't hear everyday. After reading this quote it really shows how different places can be, even in close proximity.
   
-***  
+  
+*** 
+
+Garrett Joiner - @garrettjoiner
+
+“Everybody must steal in Cuba for survival” pg. 156
+
+This sentence reminded me of the discussion we had in class on Monday. Specifically about the wage gap. We talked about how the wage gap increased after the opening of the markets, and this chapter we actually get to read some first-hand accounts like the one I chose for this assignment. The Cuban economy is so unique is so many ways. The large dependency on agriculture and the tourist industry plus years of being the US puppet to all the sudden not getting any business from them leaves Cuba so vulnerable to events that could potentially destroy or hurt their economy. With that being said there are some events that really were critical to the way Cuba is today. Here are some of the examples the book gave that peaked my interest. With the natural disasters that happened in Cuba and the worldwide recession that happened in 2008, would this have potentially just exacerbated a situation that made the wage gap larger? In other words did they have to change the system because of the disasters and recession, or was is something that was going to happen because that is the way Raul wanted the country to run? This close to a what-if scenario, which is not the best way of analyzing a historical event, but it is something that peaks the interest of the reader. 
+ 
+*** 
   
 **Megan Schmucker - @rushin-spy**  
   
