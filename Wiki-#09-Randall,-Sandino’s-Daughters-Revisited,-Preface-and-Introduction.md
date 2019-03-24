@@ -4,7 +4,10 @@
 (Dr. Herr- @drherr)  
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences. 
-
+***
+Kylie Decesere -@Kylie-D
+"Women eventually made up 30 percent of the Sandinista army, and more than a few outstanding female combatants rose to positions of leadership within the FSLN." (p. 5)
+I chose this quote because it just shows how important women were to everything that was happening. 30 percent is a lot more than it may seem, especially for women during this time period. It's upsetting that no one wanted to recognize the contribution women had. The women who were involved in this were given many responsibilities and they contributed so much time and effort. The sentence after my quote said that the women soldiers were better educated than the men were. This just shows that it didn't matter to the men how educated the women were. All that matter were the men. The women soldiers were given extra responsibilities. They had to take care of the men and make food but were still women soldiers. The reading really goes to show that women weren't acknowledged at all and had to fight hard to try and be somewhat equal to the men. 
 ***
 Eric Ahrens - @era46
 
