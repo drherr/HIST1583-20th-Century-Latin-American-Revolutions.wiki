@@ -27,8 +27,14 @@ The differences between how modern and past cultures saw women’s place in soci
 “Revolutionary feminists throughout Latin America were talking about one of the questions central to their politics: Can women be organized as women through general struggle, or must they be mobilized around specifically feminist issues?” (Page 21).
 
 Yes they can be organized through general struggle. And no they do not need to be mobilized around specially feminist issues. Referring back to the Mexican Revolution, we read about women organizing to rebel against imported goods.  The significance of this?  Imported goods were much more convenient than producing your own goods, which meant the women were taking on the burden of finding other ways to support their family.  This widespread rebellion was not about feminist issues, but instead, about women choosing to use their platform to take a stand.  They sacrificed a lot just for a common “Mexican” cause, and not a feminist cause.  The role of women is sadly overlooked in some instances of war.  In Mexico’s case, there is no Revolution without the help of the women.  So to assumed women MUST be mobilized around feminist issues is simply false. 
-***
+***  
+  
 
+**Jeremy McLaughlin - @jpmcl23  **. 
+
+“The last months and even years of war in Nicaragua saw a number of extraordinary women taking on leadership roles and successfully carrying out tasks unheard of to that point in the history of women’s revolutionary participation.” (Page 21)    
+
+  I thought this quote was significant because, like the Mexican revolution, we see a huge impact on the revolution coming from women involved. We often times see the world and in history in the perspective of white men, this document gives us a chance to view how women can be important in big historical scenarios, such as a rvolution. This is a different tendency compared to the sexists views often described in American versions of historical events. We get a detailed description of how women were able to change and have lasting impacts on the Nicaraguan revolution. The way women were able to hide weapons, whether in markets or in churches, was an essential part in helping the revolution become successful in overthrowing the tyrannical government in Nicaragua. Despite the fact that often times women were caught and often thrown in jail to rot or often beaten to death, this was a huge step forward for women everywhere because it shows the true desire women have to be a part of something bigger and contribute to the war efforts
 Eric Ahrens - @era46
 
 “The last months and even years of war in Nicaragua saw a number of extraordinary women taking on leadership roles and successfully carrying out tasks unheard of to that point in the history of women’s revolutionary participation.” (Page 21)
