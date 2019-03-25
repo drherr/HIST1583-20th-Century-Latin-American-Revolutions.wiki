@@ -16,7 +16,16 @@ The footnote to this quote goes on to talk about the policy behind the forced st
 Kylie Decesere -@Kylie-D
 "Women eventually made up 30 percent of the Sandinista army, and more than a few outstanding female combatants rose to positions of leadership within the FSLN." (p. 5)
 I chose this quote because it just shows how important women were to everything that was happening. 30 percent is a lot more than it may seem, especially for women during this time period. It's upsetting that no one wanted to recognize the contribution women had. The women who were involved in this were given many responsibilities and they contributed so much time and effort. The sentence after my quote said that the women soldiers were better educated than the men were. This just shows that it didn't matter to the men how educated the women were. All that matter were the men. The women soldiers were given extra responsibilities. They had to take care of the men and make food but were still women soldiers. The reading really goes to show that women weren't acknowledged at all and had to fight hard to try and be somewhat equal to the men. 
-***
+***  
+  
+**Megan Schmucker - @rushin-spy**  
+  
+"Sandino is also believed to have had a mistress, a Salvadoran named Teresa Villatoro who led one of the guerilla columns- an early internationalist as well as a woman apparently engaged in front-line combat." (pg. 11)  
+  
+Over the course of learning about the revolutions this semester, I have been disappointed in the representation of women and the roles they occupied. In the Mexican Revolution, women fought in battle alongside men, yet none of the sources we looked at covered this. Instead, they spoke of how women occupied the same roles they would have had if there was no fighting. A prime example of this is preparing food for her man so he can be well-fed for the next battle he must fight in. When discussing the Cuban Revolution, we did not cover much of the actual fighting, leaving women's roles in this revolution unknown. Research for the TimeMapper project, however, has shown that women played a vital part in the fighting that took place to overthrow Batista. Reading this line, where it is made obvious how important a role women played in the actual fighting was like a breath of fresh air after how hidden women in combat has been thus far. What makes this quote even more interesting is that the woman mentioned, Villatoro, held a high enough rank to lead a column of soldiers. This is rarely ever mentioned by historians, making the fact stand out to me as I was reading it. I hope to read about more women in positions such as Villatoro's throughout the other materials we cover on the Nicaraguan Revolution.  
+  
+***  
+  
 Eric Ahrens - @era46
 
 “The last months and even years of war in Nicaragua saw a number of extraordinary women taking on leadership roles and successfully carrying out tasks unheard of to that point in the history of women’s revolutionary participation.” (Page 21)
