@@ -40,7 +40,7 @@ The differences between how modern and past cultures saw women’s place in soci
   
 I chose this quote because it gives the reader a pivotal look into religion and the sway of the revolution in Nicaragua. Some women were heavily inspired by the Bibles teachings. By applying a different outlook, many found new revolutionary feelings fueled by the teachings of Catholicism. Many of these women looked to the divine figure of Mary for liberation. During the Colonial Latin American course, it was interesting to see how important Christianity was, especially since it was the primary source of colonial efforts. During those times, one could say that Christianity was used to oppress the people. It divided Natives into segregated communities and defied how you would be educated. This quote shows that instead of being a tool of oppression, Catholicism is now being used to inspire and liberate. It’s very interesting to see the after affects of Colonialism in the world. Latin America is a great place to look, especially when considering how long their colonization lasted. The imprint of Catholicism is still present, and the way it’s being applied is revolutionary in its own kind of way.
 ***
-Jonathan Horanic - @jonhoranic
+**Jonathan Horanic - @jonhoranic**
   
 “In retrospect, it is easy to see that this lack of autonomy in a succession of women’s organizations stifled or submerged the possibilities for developing a truly feminist movement.” (P. 17)
   
