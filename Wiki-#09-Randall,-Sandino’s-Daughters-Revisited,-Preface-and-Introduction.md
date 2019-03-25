@@ -32,7 +32,17 @@ This sentence struck me a weird way, it made me excited to read forward and gain
 “Still, from these brief historical notes it would be a mistake to assume that the original inhabitants of Central America respected women’s power or place in society any more than today’s patriarchy does.” (p. 7) 
   
 The differences between how modern and past cultures saw women’s place in society is a never-ending source of debate in women’s history.  There are many who like to argue it was better due to the sexual freedoms described in the previous paragraph, though as this sentence proves that is not how this author thinks of it.  I think it is very important to realize, when talking about more modern struggles for women’s equality, the struggle was less about improving the place of women’s role in society and more about broadening people’s perception of it.  The role of women in the native society described in the previous section may have seemed more progressive compared to the role they had in Catholic society to the modern eye, but whether or not that position was an equal one cannot be determined on that metric alone.  True equality would lie in tolerance and acceptance of women who stepped outside of their society’s idea of gender roles.  This would have been just as heavily punished by both cultures.  The issue we have seen in past revolutions is that that women were forced out of their gendered roles by necessity and then pushed back.  This was largely done because of a shared desire for normalcy, which is acknowledged here.  
-***  
+***    
+  
+**Megan Schmucker - @rushin-spy**  
+  
+"Sandino is also believed to have had a mistress, a Salvadoran named Teresa Villatoro who led one of the guerilla columns- an early internationalist as well as a woman apparently engaged in front-line combat." (pg. 11)
+  
+  
+Over the course of learning about the revolutions this semester, I have been disappointed in the representation of women and the roles they occupied. In the Mexican Revolution, women fought in battle alongside men, yet none of the sources we looked at covered this. Instead, they spoke of how women occupied the same roles they would have had if there was no fighting. A prime example of this is preparing food for her man so he can be well-fed for the next battle he must fight in. When discussing the Cuban Revolution, we did not cover much of the actual fighting, leaving women's roles in this revolution unknown. Research for the TimeMapper project, however, has shown that women played a vital part in the fighting that took place to overthrow Batista. Reading this line, where it is made obvious how important a role women played in the actual fighting was like a breath of fresh air after how hidden women in combat has been thus far. What makes this quote even more interesting is that the woman mentioned, Villatoro, held a high enough rank to lead a column of soldiers. This is rarely ever mentioned by historians, making the fact stand out to me as I was reading it. I hope to read about more women in positions such as Villatoro's throughout the other materials we cover on the Nicaraguan Revolution.
+  
+  
+***
   
 (Chris Dutrow- @chrisdutrow)  
   
