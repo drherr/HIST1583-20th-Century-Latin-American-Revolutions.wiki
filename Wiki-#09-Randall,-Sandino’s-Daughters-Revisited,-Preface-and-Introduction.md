@@ -4,6 +4,14 @@
 (Dr. Herr- @drherr)  
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences. 
+***  
+  
+**(Sam Leonard - Ace-Trainer)**  
+  
+“Insofar as the last-mentioned struggled was concerned, because we knew what U.S. reproduction policy was doing in Latin America we were more likely to be fighting against enforced sterilization than for the right to choose abortion.” (4)  
+  
+The footnote to this quote goes on to talk about the policy behind the forced sterilization. Under Eisenhower, U.S. policy was implementing this in third-world countries. Many women were affected by this, and Eisenhower’s reasoning was that this was a way to protect against future revolutionaries being born. I chose this quote because I was not aware of the fact that the U.S. was enforcing such policies outside of the country. I am not surprised to learn this though, as around the same time the U.S. was forcibly sterilizing women within the country, those whom they deemed unfit to have children. Learning about this is frustrating, and it brings much anger to me, as to force women to be sterilized is unethical and violating. I am angry for these women who were not given a choice, or were perhaps sterilized under false pretenses (as the U.S. often took advantage within its on country of those who did not speak English very well, or were giving birth already and taking that opportunity to ensure that that women did not have anymore children without her consent). But regardless of my feelings, I feel that this is something that is important to talk about. As far as I am aware, this is not common knowledge that the U.S. had such policies, and was doing these things. I am not sure that the U.S. has been held accountable for the crimes it has committed against these women. For these reasons, this is why it is important that it is discussed.  
+  
 ***
 Kylie Decesere -@Kylie-D
 "Women eventually made up 30 percent of the Sandinista army, and more than a few outstanding female combatants rose to positions of leadership within the FSLN." (p. 5)
