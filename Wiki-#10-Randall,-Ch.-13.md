@@ -5,6 +5,11 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences. 
 
+***  
+**Samantha Koury -@samanthakoury**  
+"Now I understood and was able to articulate my own rebellion within the family, within the roles it's possible fora  woman to play. And then there was my experience with racism in the United States. While I was studying there, the first blacks were integrating into the public schools..." (p.190)  
+This quote is a whole lot of information in a little tiny bit of the reading. First she shares how she is more knowledgeable now and can rebel efficiently against not only with society but her own family as well. This shows a lot of strength within herself. In her family is not only her father who is above her but also her many older brothers and that has to be a lot on a woman in this time period. I just admire her a lot for recognizing her strength here. Then right after she states how she was going through this time within herself during the time blacks were being allowed in schools and that had to feel like a lot of pressure as well. So not only is she now trying to find strength within herself being a woman, but now as a Nicaraguan in a newly accepting United States. She later shares how she would socialize with black girls as well as the white friends she had already made, and overtime she would get into more trouble because she treated them all well. I could not imagine going through all of this in such a stressful time in her life, especially being away from home. Home was worse for her as a female, but it is where she is most familiar with and has family and perhaps other friends to relate to her or at least understand her struggles.  
+
 ***
 Eric Ahrens - @era46
 
