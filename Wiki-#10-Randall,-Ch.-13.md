@@ -7,7 +7,7 @@ I chose this sentence because........and my reason and explanation should go on 
 
 ***  
 **Tyler D’Ascenzo - @tylerdascenzo** 
-“I cried for so many lies I’d been told for so many years, and also because I finally knew it wasn’t me who was crazy; I was okay. I’d always been made to feel like the weird one, the crazy one (page 289-290).
+“I cried for so many lies I’d been told for so many years, and also because I finally knew it wasn’t me who was crazy; I was okay. I’d always been made to feel like the weird one, the crazy one”(page 289-290).
 
 I like this quote because it shows us the self actualization of Sofia. This was particularly powerful because she broke the Nicaraguan mold of most women. And in doing so, she learned more about what feminism is and he own potentials as a human being.  I can only imagine being locked up for all of your life and one day you catch a break. You escape your history and can write your own history.  That’s what Sofia did.  She came to the US and was exposed to who she could be.  She wasn’t just a women who was to be controlled by the men in her life and follow her mothers footsteps. Such a powerful moment that a lot of women around the world might never experience.  As heartbreaking as it seems, this is reality.  She is lucky to have learned her actual worth, that some women, never see in their lifetime, unfortunately.
 ***
