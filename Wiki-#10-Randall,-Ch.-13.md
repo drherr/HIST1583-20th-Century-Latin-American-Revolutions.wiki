@@ -19,7 +19,7 @@ I chose this quote because if I was Sofia Montenegro I would be pretty upset for
   
 *** 
   
-**(Sam Leonard - Ace-Trainer)**  
+**(Sam Leonard - @Ace-Trainer)**  
   
 “Because, I said, ‘If I was willing to risk myself, why did I have to be a genuine, bona fide worker for them to give me military training?’” (294)  
   
