@@ -17,6 +17,14 @@ Eric Ahrens - @era46
 
 I chose this quote because if I was Sofia Montenegro I would be pretty upset for being denied to go to college because of my gender. It was very sexists for her father to say that even though she passed the exam, she was still a girl and that’s why she wasn’t good enough for college. Her father basically wanted her to marry a man and be submissive to him. She went to art school because she couldn’t become an architect. She was very made at everyone because of this rejection. She wanted to destroy this sexists system starting with her family. When my grandmother was young she was denied to go to college because her father wanted to send the boys off to school so they could take care of families of their own. It wasn’t until years later; she got her college education at California University of Pennsylvania and became a school teacher. She never gave up her dream on what she wanted to accomplish in life and for that I have respect for her. Sofia Montenegro didn’t want to be a painter as she rather be a revolutionary to change the world itself for the better.   
   
+*** 
+  
+**(Sam Leonard - Ace-Trainer)**  
+  
+“Because, I said, ‘If I was willing to risk myself, why did I have to be a genuine, bona fide worker for them to give me military training?’” (294)  
+  
+I thought this quote was rather interesting. In the previous sentences she reveals that she among others found out that there were people in MAP that joined and received military training. She notes, however, that these individuals were “pure proletarian stock.” She makes a good point, why does she have to be from that class to receive training? It does not seem effective to not train everyone who joins the cause. That said, it seems clear why they did not train them. They probably did not train them because of their class, because they did not think they were worth it. Perhaps they thought they would give up because it was too hard. Or maybe they just did not take them seriously. She mentions that often her arguments were met with the reply, “Those are petit-bourgeois notions,” (292). It’s not too far of a stretch to imagine they simply did not take them seriously considering they were so set in their ideals that considering other things they would reply that sentence as a rebuttal (that’s not to say that any of their ideals were not important or bad, simply that they did not necessarily listen to other ideas because they did not align with their current thinking).  
+  
 ***  
   
 **Megan Schmucker - @rushin-spy**  
