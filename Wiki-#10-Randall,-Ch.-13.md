@@ -45,7 +45,7 @@ I chose this quote because it was shocking to see how siblings would go against 
   
 ***  
 (Chris Dutrow- @chrisdutrow)  
-“The essence of feminism is its democratizing character; feminism promotes a general as well as a radical democratization.”  
+“The essence of feminism is its democratizing character; feminism promotes a general as well as a radical democratization.”(p. 305)  
   
 I chose this sentence because during this part of the reading, or shortly before this quote, I began to think about what I wanted to use in the wiki. Before I came to this section of the interview, I was very interested in defining her political leanings. Montenegro uses words that denote radicalism (left) like her aim at establishing a “utopia”. This would cause one to denote her as a socialist or even a communist. But her democratic notions defy this (more towards her communist leanings, democratic socialism is a well-known possibility). Montenegro’s connection to Marx and Engels only complicates things. Since most of these texts provided the base to her feminist ideals its hard to define her. She also talks about democratizing the FSLN in 1989 and how she saw it as necessary. This quote helped me to reach a conclusion by the time I reached this part of the interview, and I found it appropriate to use it.  
   
