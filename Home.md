@@ -1,4 +1,4 @@
-# Welcome to the HIST0501- MODERN LATIN AMERICA wiki!
+# Welcome to the HIST1583-20th Century Latin American Revolutions wiki!
   
 ## Wiki Assignment Description 
 For each Wiki page, choose what you think is the most important sentence of the reading and explain why
